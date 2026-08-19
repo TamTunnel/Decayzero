@@ -12,7 +12,7 @@ import {
   Cpu,
   RefreshCw,
   CheckCircle2,
-  AlertCircle,
+  BookOpen,
   Terminal,
   Zap,
 } from "lucide-react";
@@ -67,6 +67,7 @@ export function Navbar() {
     { label: "Telemetry & Logs", href: "/telemetry", icon: BarChart3 },
     { label: "MCP Hub", href: "/settings/mcp", icon: Radio },
     { label: "Policies & SLA", href: "/settings/policies", icon: Sliders },
+    { label: "Docs & Help", href: "/help", icon: BookOpen },
   ];
 
   return (
