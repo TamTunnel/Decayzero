@@ -1,0 +1,15 @@
+{
+  "name": "decayzero-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*"
+  ],
+  "scripts": {
+    "dev": "npm --prefix apps/cockpit run dev",
+    "build": "npm --prefix apps/cockpit run build",
+    "start": "npm --prefix apps/cockpit run start",
+    "daemon:build": "cargo build --manifest-path apps/janitor-daemon/Cargo.toml",
+    "daemon:run": "cargo run --manifest-path apps/janitor-daemon/Cargo.toml"
+  }
+}

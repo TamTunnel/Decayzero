@@ -1,0 +1,5 @@
+[workspace]
+members = [
+    "apps/janitor-daemon"
+]
+resolver = "2"
